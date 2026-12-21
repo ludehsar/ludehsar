@@ -60,9 +60,11 @@
 ## Experience
 
 ```mermaid
+%%{init: {"gantt": {"leftPadding": 130, "barHeight": 26, "barGap": 8, "fontSize": 13, "sectionFontSize": 13}}}%%
 gantt
     dateFormat YYYY-MM-DD
     axisFormat %Y
+    tickInterval 12month
     todayMarker off
     section Enosis Solutions
     Software Engineer :done, 2022-04-01, 2023-04-30
@@ -91,7 +93,7 @@ gantt
 
 ## Open source
 
-- [**zephyr**](https://github.com/ludehsar/zephyr): open-source time tracking and invoice management for remote developers, built on SST.
+- [**LeetCode List Cloner**](https://github.com/ludehsar/leetcode-problem-list-clone): Chrome extension that copies every problem from a LeetCode problem list, tag, company page, or study plan into one of your own lists.
 - [**CustomCFChart**](https://github.com/ludehsar/CustomCFChart): Chrome extension that improves Codeforces rating charts and lets you compare ratings.
 - [**Competitive-Programming**](https://github.com/ludehsar/Competitive-Programming): the algorithm and data structure library of ICPC teams CU 413 and CU BadToTheBone.
 
